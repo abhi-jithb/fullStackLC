@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS</title>
+    <style>
+        button{
+            border: none;
+            margin-left: 20px;
+            cursor: pointer;
+        }
+        .uber{
+            background-color: black;
+            color: white;
+            height:45px;
+            width: 140px;
+            font-size: 14px;
+            transition: opacity 0.15s;   
+        }
+        .uber:hover{
+            opacity: 0.8;
+        }
+        .uber:active{
+            opacity: 0.5;
+        }
+        .amazon{
+            background-color: rgb(245, 205, 3);
+            height:40px;
+            width: 220px;
+            border-radius:55px;
+            font-size: 16px;
+        }
+        .amazon:hover{
+            background-color: rgba(197, 166, 10, 0.925);
+        }
+
+        .github{
+            height: 50px;
+            width: 120px;
+            font-size: 16px;
+            font-weight: bold;
+            color: white;
+            border-radius: 6px;
+            background-color: rgb(46, 164, 79);
+            transition: box-shadow 0.15s;
+        }
+        .github:hover{
+            
+            box-shadow: 0px 5px 8px rgba(0, 0, 0, 0.15);
+        }
+
+        .bootstrap-start{
+            background-color: rgb( 121, 82, 179);
+            height: 50px;
+            width: 130px;
+            color: white;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: bold;
+            transition: background-color 0.15s;
+        }
+        .bootstrap-start:hover{
+            background-color: rgb(109, 65, 174);
+        }
+        .bootstrap-download{
+            background-color: white;
+            border: solid 1px black;
+            font-weight: bold;
+            color: rgb(108, 117, 125);
+            height: 50px;
+            width: 130px;
+            border-radius: 4px;
+            font-size: 14px;
+            transition: background-color 0.15s, color 0.15s;
+        }
+        .bootstrap-download:hover{
+            background-color: rgb(108, 117, 125);
+            color: white;
+        }
+
+        .linkedin-apply{
+            background-color: rgb(10, 102, 194);
+            font-size: bold;
+            font-size: 16px;
+            font-weight: 700;
+            color: white;
+            height: 40px;
+            width: 270px;
+            border-radius: 100px;
+            transition: background-color 0.15s;
+        }
+        .linkedin-apply:hover{
+            background-color: rgb(12, 81, 150);
+        }
+        .linkedin-save{
+            background-color: white;
+            border: solid 1px rgb(5, 89, 173);
+            color: rgb(10, 102, 194);
+            font-weight: 700;
+            font-size: 16px;
+            height: 40px;
+            width: 90px;
+            border-radius: 20px;
+            transition: border 0.15s, background-color 0.15s;
+        }
+        .linkedin-save:hover{
+            border: solid 2px rgb(5, 89, 173);
+            background-color: rgb(191, 220, 249);
+        }
+
+        .link{
+            color: rgb(0, 113, 133);
+            transition: color 0.15s;
+        }
+        .link:hover{
+            color: red;
+        }
+        
+        .title{
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .price{
+            color: rgb(0, 118, 0);
+            font-weight: bold;
+        }
+
+        .addCart{
+            background-color: rgb(255, 216, 20);
+            font-size: 16px;
+            height: 30px;
+            width: 150px;
+            border-radius: 20px;
+            transition: opacity 0.15s
+        }
+        .addCart:hover{
+            background-color: rgb(247, 202, 0);
+        }
+        .addCart:active{
+            opacity: 0.5;
+        }
+        .buyNow{
+            background-color: rgb(255, 164, 28);
+            font-size: 16px;
+            height: 30px;
+            width: 110px;
+            border-radius: 20px;
+            transition: background-color .015s, opacity 0.15s;
+        }
+        .buyNow:hover{
+            background-color: rgb(222, 142, 23);
+        }
+        .buyNow:active{
+            opacity: 0.5;
+        }
+
+    </style>
+</head>
+<body>
+    <button class="uber">Request now</button>
+    <button class="amazon">Add to Cart</button>
+    <button class="github">Sign up</button>
+
+    <br><br><br>
+
+    <button class="bootstrap-start">Get started</button>
+    <button class="bootstrap-download">Download</button>
+
+    <br><br>
+
+    <button class="linkedin-apply">Apply on company website</button>
+    <button class="linkedin-save">Save</button>
+
+    <br><br><br>  <hr>
+
+    <a class="link" href="https://amazon.com">Back to Amazon</a>
+    <p class="title">Nike Black Running Shoes</p>
+    <p class="price">$39 - in stock.</p>
+    <p>Free delivery tomorrow.</p>
+    <button class="addCart">Add to Cart</button>
+    <button class="buyNow">Buy now</button>
+</body>
+</html>
