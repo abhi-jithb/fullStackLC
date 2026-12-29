@@ -2,28 +2,27 @@
     width: 300px;
     display: inline-block;
     vertical-align: top;
-    width: 300px;
     margin-right: 4px;   
 }
 .thumbnail{
     width: 300px;
     display: block;
 }
+.thumbnail-container{
+    margin-bottom: 12px;
+}
 
 .search-bar{
     display: block;
 }
 
-.icon{
-    display: inline-block;
-    object-fit: cover;
-    object-position: right;
+.profile-icon{
     width: 40px;
-    height: 40px;
-    border-radius: 20px;
+    border-radius: 50px;
 }
 
 .title{
+    margin: 0;
     font-size: 14px;
     font-weight: 500;
     margin-bottom: 12px;
@@ -39,4 +38,15 @@
 
 .author{
     margin-bottom: 4px;
+}
+
+.profile-container{
+    display:inline-block;
+    width: 50px;
+    vertical-align: top;
+}
+.container-info{
+    display: inline-block;
+    width: 200px;
+    
 }
