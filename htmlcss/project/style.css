@@ -3,30 +3,35 @@ p{
     margin-top: 0;
     margin-bottom: 0;
 }
-
+.search-bar{
+    display: block;
+}
 .preview{
     width: 300px;
     display: inline-block;
     vertical-align: top;
     margin-right: 4px;   
 }
+.thumbnail-container{
+    margin-bottom: 12px;
+}
 .thumbnail{
     width: 300px;
     display: block;
 }
-.thumbnail-container{
-    margin-bottom: 12px;
-}
-
-.search-bar{
-    display: block;
+.container-grid{
+    display: grid;
+    grid-template-columns: 50px 1fr;
+    margin-bottom: 8px;
 }
 
 .profile-icon{
     width: 40px;
     border-radius: 50px;
+} 
+.container-info{
+    width: 200px;
 }
-
 .title{
     margin: 0;
     font-size: 14px;
@@ -46,13 +51,4 @@ p{
     margin-bottom: 4px;
 }
 
-.profile-container{
-    display:inline-block;
-    width: 50px;
-    vertical-align: top;
-}
-.container-info{
-    display: inline-block;
-    width: 200px;
-    
-}
+
