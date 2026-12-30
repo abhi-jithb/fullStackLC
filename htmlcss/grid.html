@@ -1,0 +1,31 @@
+<html>
+    <head>
+        <title>Grid Experiments</title>
+    </head>
+    <body>
+        
+        <div style="display: grid; grid-template-columns: 200px 200px;">
+            <div style="background-color: yellow;">hi</div>
+            <div style="background-color: black; color: white; ">hello</div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 200px 200px 200px; margin-top: 20px;">
+            <div style="background-color: yellow;">200px text isnot working in this so we need to space it out!</div>
+            <div style="background-color: black; color: white; ">200px</div>
+            <div style="background-color: yellow;">200px</div>
+            <div style="background-color: black; color: white;">200px</div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 200px 1fr; margin-top: 20px;">
+            <div style="background-color: yellow;">200px</div>
+            <div style="background-color: black; color: white; ">1fr</div>  <!-- free space -->
+        </div>
+
+        <div style="display: grid; grid-template-columns: 200px 1fr 2fr; margin-top: 20px;">
+            <div style="background-color: yellow;">200px</div>
+            <div style="background-color: black; color: white; ">1fr</div>  <!-- free space -->
+            <div style="background-color: yellow;">2fr</div>  <!-- twice the 1fr -->
+            
+        </div>
+    </body>
+</html>

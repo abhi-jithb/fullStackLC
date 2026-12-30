@@ -4,3 +4,6 @@
 * opacity value => btwn 0 & 1
 * block tags -> p, div etc
 * inline tags -> span, strong, i, em etc
+
+* incline tags have some problem with margin like it takes margin defaultly makfin the div tags together without space soles this probelm but not easy to read code. => solution is: GRID
+
