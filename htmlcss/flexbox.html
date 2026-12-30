@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Flex Box Practice</title>
 </head>
-<body>
+<body style="padding-bottom: 1000px;">
     <div style="display: flex; flex-direction: row;">
         <div style="background-color: yellow;">div 1 text</div>
         <div style="background-color: black; color: white;">div 2 <div>hiiii</div><p>text</p></div>
@@ -19,10 +19,19 @@
     <div style="display: flex; flex-direction: row; margin-top: 30px; ">
         <div style="background-color: black; color: white; flex: 1;">flex 1</div>
         <div style="width: 100px; background-color: rgb(34, 255, 0);">100px</div>  <!-- changing order is flexible -->
-
         <div style="background-color: yellow; flex: 2;">flex 2</div>
     </div>
 
-    
+    <div style="display: flex; flex-direction: row; margin-top: 30px; height: 70px; border: solid 1px gray; justify-content: center;">
+        <div style="width: 100px; background-color: black; color: white;">100px</div>
+        <div style="width: 100px; background-color: rgb(34, 255, 0);">100px</div>  <!-- changing order is flexible -->
+        <div style="width: 100px; background-color: yellow;">100px</div>
+    </div>
+
+    <div style="display: flex; flex-direction: row; margin-top: 30px; height: 70px; border: solid 1px gray; justify-content: center;">
+        <div style="width: 100px; background-color: black; color: white;">100px</div>
+        <div style="width: 100px; background-color: rgb(34, 255, 0);">100px</div>  <!-- changing order is flexible -->
+        <div style="width: 100px; background-color: yellow;">100px</div>
+    </div>
 </body>
 </html>
