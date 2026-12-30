@@ -3,10 +3,17 @@
     justify-content: space-between;
     align-items: center;
     border: solid 1px red;
-    padding: 10px;
-    margin-bottom: 40px;
+    height: 50px;
 }
 
-.left-section{}
-.middle-section{}
-.right-section{}
+.left-section{
+    background-color: antiquewhite;
+    width: 200px;
+}
+.middle-section{
+    background-color: bisque;
+    flex: 1;
+}
+.right-section{
+    background-color: chocolate;
+}
