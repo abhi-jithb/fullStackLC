@@ -6,10 +6,24 @@
 }
 
 .thumbnail-container{
+    position: relative;
+
     margin-bottom: 12px;
 }
 .thumbnail{
     width: 100%;
+}
+.video-time{
+    position: absolute;
+    bottom: 12px;
+    right: 4px;
+    background-color: black;
+    color: white;
+    font-size: 12px;
+    padding: 4px;
+    border-radius: 2px;
+    font-weight: 500;
+    font-family: Roboto, Arial;
 }
 .container-grid{
     display: grid;
