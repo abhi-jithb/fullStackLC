@@ -22,4 +22,6 @@ positon
 static, fixed
 top -> specifies how far the element should be from top
 
-left, right are other properties. giving any of these together will strech (eg: left: 50px; right: 50px)
+* if u need to resizze the fixed position we need to use top, bottom, left, right are other properties. giving any of these together will strech (eg: left: 50px; right: 50px)
+
+if dont need to resize then set height and width
