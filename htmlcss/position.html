@@ -7,13 +7,15 @@
     padding-top: 60px;
     padding-left: 90px;">
 
+
     <div style="background-color: black;
         color: white; position: fixed;
         top: 0;
         bottom: 0;
         left: 0px;
         right: 0px;
-        height: 50px;">
+        height: 50px;
+        z-index: 999">
         header
     </div>
 
@@ -25,7 +27,27 @@
     left: 0;
     bottom: 0;
     width: 80px;
-    ">Sidebar</div>
+    ">Sidebar
+
+   <div style="
+    position: absolute;
+    color: black;
+    background-color: yellow;
+    top: 0;
+    right: 0px;
+    
+    ">X</div>
+</div>
+
+
+   <div style="
+    position: absolute;
+    background-color: yellow;
+    right: 10px;
+    top: 90px;
+    z-index: 1;
+    ">absolute</div>
+ 
         
     <div
         style="background-color:red;
@@ -35,10 +57,22 @@
         div1
     </div>
         
-        <div
+    <div
         style="background-color:lightblue;
         width: 250px;
         height: 250px; 
-        position: static">div1</div>
+        position: relative">
+        div2
+
+        <div style="
+            position: absolute;
+            background-color: black;
+            color: white;
+            right: 20px;
+            bottom: 20px;
+            z-index: 1;
+            ">5 : 00
+        </div>
+    </div>
     </body>
 </html>
