@@ -1,19 +1,25 @@
 .header{
     display: flex;
     justify-content: space-between;
-    align-items: center;
+    /* align-items: center; */
     border: solid 1px red;
     height: 50px;
+    background-color: yellow;
 }
 
 .left-section{
-    background-color: antiquewhite;
+    background-color: blue;
     width: 200px;
-}
-.middle-section{
-    background-color: bisque;
     flex: 1;
 }
+.middle-section{    
+    background-color: green;
+    flex: 2; 
+    margin-left: 70px;
+    margin-right: 36px;
+    max-width: 600px;
+}
 .right-section{
-    background-color: chocolate;
+    background-color: red;
+    flex: 1;
 }
