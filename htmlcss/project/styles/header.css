@@ -56,10 +56,21 @@
     margin-left: -1px;
     margin-right: 8px;
     cursor: pointer;
+    position: relative;
 }
 .search-icon{
     height: 25px;
     margin-top: 4px;
+}
+.search-btn .tooltip{
+    position: absolute;
+    background-color: grey;
+    color:white;
+    padding: 4px 8px;
+    border-radius: 2px;
+    font-size: 12px;
+    bottom: -30px;
+    opacity: 1;
 }
 .voice-search-btn{
     height: 40px;
