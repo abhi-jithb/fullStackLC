@@ -2,7 +2,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    height: 50px;
+    height: 55px;
     position: fixed;
     top: 0;
     bottom: 0;
@@ -10,7 +10,7 @@
     right: 0;
     background-color: white;
     border-bottom: solid 1px rgb(225, 225, 225);
-    z-index: 999;
+    z-index: 100;
 }
 
 .left-section{
