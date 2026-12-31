@@ -11,3 +11,7 @@
 
 * for grid layout is more rigid : changing positions will be affecting the code
 
+targetting a placeholder in an input elemnt using a psudo class using ::
+eg: ```
+classname::placeholder{property: value}
+```
