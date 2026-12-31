@@ -15,3 +15,11 @@ targetting a placeholder in an input elemnt using a psudo class using ::
 eg: ```
 classname::placeholder{property: value}
 ```
+
+
+positon 
+
+static, fixed
+top -> specifies how far the element should be from top
+
+left, right are other properties. giving any of these together will strech (eg: left: 50px; right: 50px)
