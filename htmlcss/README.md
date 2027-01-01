@@ -35,3 +35,6 @@ fixed = placced in the browser window.
 
 absolute = placed on the page.
 (moves when scrolled.)
+
+* white-space  property empties white space.
+* pointer-events: none ; removes the div elements or other elements properties reflect or overlap.
