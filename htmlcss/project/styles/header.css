@@ -56,13 +56,25 @@
     margin-left: -1px;
     margin-right: 8px;
     cursor: pointer;
-    position: relative;
 }
 .search-icon{
     height: 25px;
-    margin-top: 4px;
 }
-.search-btn .tooltip{
+.search-btn,
+.voice-search-btn,
+.upload-icon-container,
+.youtube-apps-icon-container,
+.notification-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.search-btn .tooltip,
+.voice-search-btn .tooltip,
+.upload-icon-container .tooltip,
+.youtube-apps-icon-container .tooltip,
+.notification-container .tooltip{
     position: absolute;
     background-color: grey;
     color:white;
@@ -70,6 +82,16 @@
     border-radius: 2px;
     font-size: 12px;
     bottom: -30px;
+    opacity: 0;
+    transition: opacity 0.15s;
+    pointer-events: none;
+    white-space: nowrap;
+}
+.search-btn:hover .tooltip,
+.voice-search-btn:hover .tooltip,
+.upload-icon-container:hover .tooltip,
+.youtube-apps-icon-container:hover .tooltip,
+.notification-container:hover .tooltip{
     opacity: 1;
 }
 .voice-search-btn{
