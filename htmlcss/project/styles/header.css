@@ -45,7 +45,6 @@
     padding-left: 14px; 
 }
 .search-bar::placeholder{
-    font-family: Roboto, Arial;
     font-size: 16px;
 }
 .search-btn{
@@ -136,7 +135,6 @@
     color: white;
     padding: 1.5px 5px;
     border-radius: 10px;
-    font-family: Roboto, Arial;
     font-size: 11px;
     display: flex;
     justify-content: center;
